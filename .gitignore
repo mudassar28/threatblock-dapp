@@ -1,0 +1,15 @@
+# Local Netlify folder
+.netlify
+
+# API Keys and Secrets (CRITICAL)
+.env
+.env.local
+.env.development
+.env.production
+
+# Dependencies
+node_modules/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
